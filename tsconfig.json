@@ -1,0 +1,36 @@
+{
+  "compilerOptions": {
+    "target": "ES6", // 目标语言的版本
+    "lib": [
+      "ES2017",
+      "DOM"
+    ], // 包含 ES2017 以支持 padStart 等方法
+    "module": "ESNext", // 生成代码的模板标准
+    "jsx": "preserve",
+    "strict": true, // 开启所有严格的类型检查
+    "moduleResolution": "node", // 模块解析策略，ts默认用node的解析策略，即相对的方式导入
+    "esModuleInterop": true, // 允许export=导出，由import from 导入
+    "skipLibCheck": true, // 忽略所有的声明文件（ *.d.ts）的类型检查
+    "forceConsistentCasingInFileNames": true, // 禁止对同一个文件的不一致的引用
+    "isolatedModules": true, // 将每个文件作为单独的模块
+    "typeRoots": [
+      "typings.d.ts"
+    ], // 全局声明文件
+    "allowSyntheticDefaultImports": true,
+    "paths": {
+      "@/*": [
+        "./src/*"
+      ] // 路径别名
+    }
+  },
+  "include": [
+    "src/**/*.ts",
+    "typings.d.ts",
+    "src/**/*.tsx",
+    "src/**/*.vue"
+  ],
+  "exclude": [
+    "node_modules",
+    "dist"
+  ]
+}
